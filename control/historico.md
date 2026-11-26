@@ -1,0 +1,9 @@
+# Histórico
+
+2018-06-01 | mudou: site completo (Home, About, Services, CSS e imagens) | conferido: git log, commit b6c3a1f | divergências: não registradas
+2018-06-02 | mudou: responsividade da página inicial ajustada | conferido: git log, commit 612ed22 | divergências: não registradas
+2026-08-02 | mudou: licença GPLv3 adicionada | conferido: git log, commit 1a7eee1 | divergências: não registradas
+2026-08-15 | mudou: README documentado com Status, Limitações Conhecidas e Pendências | conferido: git log, commit 2ed35db, README.md | divergências: não registradas
+2026-11-21 | mudou: estado migrado do README para control/; site movido para src/; AGENTS.md e CLAUDE.md criados | conferido: README anterior e atual, 25 referências locais, site servido de src/ com 9 referências carregando | divergências: nenhuma
+2026-11-23 | mudou: fontes acrescentadas às listas do STATUS | conferido: README em 2ed35db e páginas em src/ | divergências: nenhuma
+2026-11-26 | mudou: .gitignore mínimo criado (lixo de Python, editor e sistema) | conferido: nenhum arquivo rastreado passou a ser ignorado | divergências: nenhuma
