@@ -1,79 +1,49 @@
 # Acme Web Design
 
-Site institucional estático criado com HTML e CSS puro. O projeto apresenta uma empresa fictícia de web design e serve como exercício prático de páginas estáticas, navegação entre páginas, layout responsivo básico e organização de assets locais.
+Este é o site institucional de uma empresa fictícia de web design, feito só com HTML e CSS puro. Serve como exercício de páginas estáticas, navegação entre páginas, layout responsivo básico e organização das imagens e dos estilos locais.
 
-O projeto não possui backend: os formulários são apenas visuais. Não há testes automatizados nem pipeline de publicação configurado.
+Não há backend. Os formulários de newsletter e de orçamento são apenas visuais: não enviam nada para lugar nenhum. Os preços da página de serviços também são de exemplo.
 
 Estado atual, próximos passos e pendências: [control/STATUS.md](control/STATUS.md).
 
-## Como Executar
+## Como executar
 
-Nenhuma instalação ou etapa de build é necessária.
+Você não precisa instalar nada nem rodar build. Abra o arquivo `src/index.html` no navegador.
 
-Abra diretamente:
-
-```text
-src/index.html
-```
-
-Ou rode um servidor estático servindo a pasta `src/`:
+Se preferir um servidor local, é preciso ter Python 3. Na raiz do projeto, rode:
 
 ```bash
-python -m http.server 8000 --directory src
+python3 -m http.server 8000 --directory src
 ```
 
-Depois acesse:
+Depois abra `http://localhost:8000/` no navegador. Clique em **Services** no menu: você deve ver a lista de serviços com os preços de exemplo e o formulário de orçamento.
 
-```text
-http://localhost:8000/
-```
+## O que tem no site
+
+- Navegação entre Home, About e Services.
+- Página inicial com seção de destaque e formulário de newsletter.
+- Apresentação de HTML5, CSS3 e design gráfico.
+- Lista de serviços com preços demonstrativos e formulário de orçamento.
+- Layout básico adaptado para telas menores, com media queries.
 
 ## Estrutura
 
 ```text
 acmewebsite/
 |-- src/
-|   |-- index.html
-|   |-- about.html
-|   |-- services.html
+|   |-- index.html      página inicial
+|   |-- about.html      página institucional "Sobre"
+|   |-- services.html   serviços e formulário visual de orçamento
 |   |-- css/
-|   |   `-- style.css
-|   `-- img/
-|-- control/
-|   |-- STATUS.md
-|   `-- historico.md
+|   |   `-- style.css   estilos globais, layout e regras responsivas
+|   `-- img/            imagens, ícones e logos usados pelo site
+|-- control/            estado do projeto
 |-- AGENTS.md
 |-- CLAUDE.md
 |-- LICENSE
 `-- README.md
 ```
 
-## Arquivos Principais
-
-| Arquivo | Função |
-| --- | --- |
-| `src/index.html` | Página inicial com destaque, newsletter e apresentação de serviços. |
-| `src/about.html` | Página institucional “Sobre”. |
-| `src/services.html` | Página de serviços e formulário visual de orçamento. |
-| `src/css/style.css` | Estilos globais, layout e regras responsivas. |
-| `src/img/` | Imagens, ícones e logos usados pelo site. |
-
-## Tecnologias
-
-- HTML;
-- CSS;
-- media queries;
-- imagens locais.
-
-## Funcionalidades
-
-- Navegação entre Home, About e Services.
-- Página inicial com seção de destaque.
-- Apresentação de HTML5, CSS3 e design gráfico.
-- Lista de serviços com preços demonstrativos.
-- Formulários visuais para newsletter e orçamento.
-- Layout básico adaptado para telas menores.
-
 ## Licença
 
-Este projeto está licenciado sob a GNU General Public License v3.0. Consulte `LICENSE`.
+Este projeto usa a GNU General Public License v3.0. Veja o arquivo [LICENSE](LICENSE).
