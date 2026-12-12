@@ -13,18 +13,6 @@ As páginas e os textos estão em inglês. A empresa, os serviços e os preços 
 - **Layout responsivo:** organização adaptada a telas menores e maiores.
 - **Acessibilidade básica:** navegação por teclado, link para pular ao conteúdo, identificação dos campos e mensagens de retorno acessíveis.
 
-## Veja o site
-
-As imagens mostram a página inicial em diferentes tamanhos de tela.
-
-**Computador**
-
-![Página inicial da Acme Web Design em uma tela de computador](src/img/screenshots/desktop.png)
-
-**Celular**
-
-<img src="src/img/screenshots/celular.png" alt="Página inicial da Acme Web Design em uma tela de celular" width="300">
-
 ## Tecnologias e organização
 
 O projeto usa tecnologias disponíveis no navegador, sem frameworks, dependências ou etapa de compilação:
