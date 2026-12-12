@@ -7,3 +7,4 @@
 2026-11-21 | mudou: estado migrado do README para control/; site movido para src/; AGENTS.md e CLAUDE.md criados | conferido: README anterior e atual, 25 referências locais, site servido de src/ com 9 referências carregando | divergências: nenhuma
 2026-11-23 | mudou: fontes acrescentadas às listas do STATUS | conferido: README em 2ed35db e páginas em src/ | divergências: nenhuma
 2026-11-26 | mudou: .gitignore mínimo criado (lixo de Python, editor e sistema) | conferido: nenhum arquivo rastreado passou a ser ignorado | divergências: nenhuma
+2026-12-12 | mudou: conteúdo fictício, formulários simulados, layout responsivo, acessibilidade e documentação; publicação no Pages descartada | conferido: páginas, estilos, formulários e README | divergências: nenhuma

@@ -1,49 +1,34 @@
-# Acme Web Design
+﻿# Acme Web Design
 
-Este é o site institucional de uma empresa fictícia de web design, feito só com HTML e CSS puro. Serve como exercício de páginas estáticas, navegação entre páginas, layout responsivo básico e organização das imagens e dos estilos locais.
+A fictional web design company's responsive website, built as a readable example and starting point for static websites. HTML provides the structure, CSS controls the presentation, and a small JavaScript file simulates form submissions. Comments explain the purpose of each layer.
 
-Não há backend. Os formulários de newsletter e de orçamento são apenas visuais: não enviam nada para lugar nenhum. Os preços da página de serviços também são de exemplo.
+The newsletter and quote forms validate their fields and display a simulated confirmation in the browser. They do not send or save data. All services and prices are fictional. With JavaScript disabled, the simulations are unavailable.
 
-Estado atual, próximos passos e pendências: [control/STATUS.md](control/STATUS.md).
+Project status: [control/STATUS.md](control/STATUS.md).
 
-## Como executar
+## Run locally
 
-Você não precisa instalar nada nem rodar build. Abra o arquivo `src/index.html` no navegador.
+Open `src/index.html` in a browser. No dependencies or build step are required. Alternatively, with Python 3 installed, run this from the project root:
 
-Se preferir um servidor local, é preciso ter Python 3. Na raiz do projeto, rode:
-
-```bash
-python3 -m http.server 8000 --directory src
+```sh
+python -m http.server 8000 --directory src
 ```
 
-Depois abra `http://localhost:8000/` no navegador. Clique em **Services** no menu: você deve ver a lista de serviços com os preços de exemplo e o formulário de orçamento.
+Then visit <http://localhost:8000/>. Use the navigation to explore Home, About, and Services. Try the forms using sample information only.
 
-## O que tem no site
-
-- Navegação entre Home, About e Services.
-- Página inicial com seção de destaque e formulário de newsletter.
-- Apresentação de HTML5, CSS3 e design gráfico.
-- Lista de serviços com preços demonstrativos e formulário de orçamento.
-- Layout básico adaptado para telas menores, com media queries.
-
-## Estrutura
+## Structure
 
 ```text
-acmewebsite/
-|-- src/
-|   |-- index.html      página inicial
-|   |-- about.html      página institucional "Sobre"
-|   |-- services.html   serviços e formulário visual de orçamento
-|   |-- css/
-|   |   `-- style.css   estilos globais, layout e regras responsivas
-|   `-- img/            imagens, ícones e logos usados pelo site
-|-- control/            estado do projeto
-|-- AGENTS.md
-|-- CLAUDE.md
-|-- LICENSE
-`-- README.md
+src/
+  index.html       Home page
+  about.html       About page
+  services.html    Services and quote form
+  css/style.css    Shared styles and responsive layout
+  js/demo.js       Local form simulations
+  img/             Local images and icons
+control/           Project status and history
 ```
 
-## Licença
+## License
 
-Este projeto usa a GNU General Public License v3.0. Veja o arquivo [LICENSE](LICENSE).
+This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).

@@ -1,241 +1,237 @@
-/* CSS FILE */
-
-/* Global */
-
-.container{ /* As "container" is a class we use the dot before the word "container". */
-    width: 80%; /* We're setting the width as a percentage in order to make the page responsive. */
-    margin: auto; 
-    overflow: hidden; /* When the screen get resized we won't see a scroolbar. */
-
+/* Shared colors and sizing keep the three pages visually consistent. */
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background: #f4f4f4;
+  line-height: 1.5;
 }
-
-ul{
-    margin: 0;
-    padding: 0;    
+/* Border-box includes padding and borders in an element's declared width. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
-
-.button_1{
-    height: 38px;
-    background: #e8491d;
-    border: 0;
-    padding-left: 20px;
-    padding-right: 20px;
-    color: #ffffff;
+body {
+  margin: 0;
 }
-
-.dark{
-    padding: 15px;
-    background: #35424a;
-    color: #ffffff;
-    margin-top: 10px;
-    margin-bottom: 10px;
+.container {
+  width: min(80%, 1200px);
+  margin-inline: auto;
 }
-
-/* Header */
-header{
-    background: #35454a;    
-    color: #ffffff; /* The header letter's color get white. */
-    padding-top: 30px; /* Margin in the top. */
-    min-height: 70px; /* When the screen gets smaller that is the minimun height it gets. */
-    border-bottom: #e8491d 3px solid; /* A very subtle orange colored border in the header. */
+img {
+  max-width: 100%;
+  height: auto;
 }
-
-header a{ /* CSS for the header links. */
-    color: #ffffff;
-    text-decoration: none; /* Remove underline. */
-    text-transform: uppercase; /* We don't have to use uppercases in the HTML markup. */
-    font-size: 16px;
+h1,
+h2,
+h3 {
+  line-height: 1.2;
 }
-
-header li{
-    float: left;
-    display: inline;
-    padding: 0 20px 0 20px; /*Top, right, bottom, left. */
+/* Reveal the skip link when it receives keyboard focus. */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 1;
+  padding: 0.6rem;
+  background: white;
+  color: #222;
 }
-
-header #branding{
-    float: left;
+.skip-link:focus {
+  top: 1rem;
 }
-
-header #branding h1{
-    margin: 0;
+:focus-visible {
+  outline: 3px solid #ffd166;
+  outline-offset: 3px;
 }
-
-header nav{
-    float: right;
-    margin-top: 10px;
+/* Flexbox aligns the brand and navigation, wrapping when space is limited. */
+.site-header {
+  color: white;
+  background: #35454a;
+  border-bottom: 3px solid #e8491d;
+  padding-block: 1.5rem;
 }
-
-header .highlight, header .current a{
-    color: #e8491d;
-    font-weight: bold;
+.header-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
-
-header a:hover{ /* When you pass the mouse over the nav the text will change its colors. */
-    color: #cccccc;
-    font-weight: bold;
+.brand {
+  margin: 0;
+  font-size: 2rem;
 }
-
-/* Body */
-
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 15px;
-    line-height: 1.5;
-    padding: 0;
-    background-color: #f4f4f4;
+.brand span,
+nav a[aria-current="page"] {
+  color: #ff9677;
 }
-
-/* Showcase */ 
-
-#showcase{
-    min-height: 400px; /* Just set a minimun value because we want the site to be responsive. */
-    background: url('../img/showcase_b.jpg') no-repeat 50% 50%; /* We move up the picture verticaly. */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+/* The overlay keeps the hero text readable over the background photograph. */
+.hero {
+  min-height: 400px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(#0008, #0008),
+    url("../img/showcase_b.jpg") center / cover;
+}
+.hero h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+}
+.hero p {
+  font-size: 1.25rem;
+}
+/* Equal-width cards collapse into a single column on smaller screens. */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  padding-block: 2rem;
+  text-align: center;
+}
+/* Main content and sidebar use flexible columns without fixed pixel widths. */
+.page-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 2rem;
+  padding-block: 1.5rem;
+}
+.dark {
+  padding: 1rem;
+  background: #35424a;
+  color: white;
+}
+.services {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.services li {
+  padding: 1.25rem;
+  border: 1px solid #ccc;
+  background: #e6e6e6;
+  margin-bottom: 0.4rem;
+}
+/* Labels remain visible; input widths include padding to prevent overflow. */
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+input,
+textarea,
+button {
+  font: inherit;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #777;
+  border-radius: 0;
+}
+textarea {
+  resize: vertical;
+}
+button {
+  padding: 0.65rem 1.25rem;
+  border: 0;
+  background: #b52f0b;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #8f2509;
+}
+.quote input,
+.quote textarea {
+  margin-bottom: 0.75rem;
+}
+/* The live region reserves no space until a simulated result is available. */
+.form-feedback:empty {
+  display: none;
+}
+.form-feedback {
+  margin-bottom: 0;
+}
+.demo-note {
+  font-size: 0.875rem;
+}
+.newsletter {
+  color: white;
+  background: #35454a;
+  padding-block: 1.25rem;
+}
+.newsletter-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.newsletter h2,
+.newsletter p {
+  margin-block: 0.4rem;
+}
+.newsletter-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+.newsletter-form {
+  min-width: min(100%, 340px);
+}
+footer {
+  padding: 1.25rem;
+  color: white;
+  background: #b52f0b;
+  text-align: center;
+}
+/* Stack columns and controls on narrow screens while retaining comfortable spacing. */
+@media (max-width: 768px) {
+  .container {
+    width: min(90%, 1200px);
+  }
+  .header-layout {
+    flex-direction: column;
     text-align: center;
-    color: #ffffff;
+  }
+  nav ul {
+    justify-content: center;
+  }
+  .features,
+  .page-layout {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    min-height: 350px;
+  }
+  .newsletter-layout {
+    display: block;
+  }
+  .newsletter-controls {
+    flex-wrap: wrap;
+  }
+  .newsletter-controls input,
+  .newsletter-controls button {
+    width: 100%;
+  }
 }
-
-#showcase h1{
-    margin-top: 100px;
-    font-size: 55px;
-    margin-bottom: 10px;
-}
-
-#showcase p{
-    font-size: 20px;
-}
-
-/* Newsletter */ 
-
-#newsletter{
-    margin-top: 20px;
-    padding: 15px;
-    color: #ffffff;
-    background: #35454a;
-}
-
-#newsletter h1{    
-    float: left;
-}
-
-#newsletter form{
-    float: right;
-    margin-top: 15px;
-}
-
-#newsletter input[type="email"]{
-    padding: 4px;
-    height: 25px;
-    width: 250px;
-}
-
-/* Boxes */
-
-#boxes {
-    margin-top: 30px;
-}
-
-#boxes .box {
-    float: left;
-    text-align: center;
-    width: 30%; /* Again, to be responsivem we set a percentage value. */ 
-    padding: 25px;
-}
-
-#boxes img{
-    width: 90px;
-}
-
-/* Main-col */
-
-article#main-col{
-    float: left;
-    width: 65%;
-}
-
-/* Sidebar */
-
-aside#sidebar{
-    float: right;
-    width: 20%; /* Again, to be responsivem we set a percentage value. */ 
-    margin-top: 10px;
-}
-
-aside#sidebar .quote input, aside#sidebar .quote textarea{ /* Note that all input elements are being affected. */
-    width: 95%;/* Again, to be responsivem we set a percentage value. */
-    padding: 5px;
-}
-
-/* Services */
-
-ul#services li{
-    list-style: none;
-    padding: 20px;
-    border: #cccccc solid 1px;
-    margin-bottom: 5px;
-    background: #e6e6e6;
-}
-
-/* Footer */
-
-footer{
-    padding: 20px;
-    margin-top: 0px;
-    color: #ffffff;
-    background-color: #e8491d;
-    text-align: center;
-}
-
-/* Media Queries */ /* Code to make the page adapt dependin on the device screen. */
-
-@media(max-width: 768px){ 
-    header #branding,
-    header nav, 
-    header nav li, 
-    #newsletter h1, 
-    #newsletter form,
-    #boxes .box,
-    article#main-col,
-    aside#sidebar{ /* The branding and other itens will be on top of each other. */
-        float: none;
-        text-align: center;
-        width: 100%;
-    }
-
-    header{ /* Add some space underneath the header when the screen get resized. */
-        padding-bottom: 20px;
-    }
-
-    #showcase{
-        min-height: 400px; /* Just set a minimun value because we want the site to be responsive. */
-        background: url('../img/showcase_b.jpg') no-repeat 50% 50%; /* We move up the picture verticaly. */
-        text-align: center;
-        color: #ffffff;
-    }
-
-    #showcase h1{ /* It's 100px margin as default. */
-        margin-top: 40px;
-    }
-
-    #newsletter button, .quote button{
-        display: block;
-        width: 100%;
-    }
-
-    #newsletter form input[type="email"], .quote input, .quote textarea{
-        width: 100%;
-        margin-bottom: 5px;
-    }    
-}
-
-
-
-
-
-
-
-
-
-
-
-

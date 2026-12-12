@@ -1,68 +1,85 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width">
-        <meta name="description" content="Affordable and professional web design."> 
-        <meta name="keywords" content="web design, affordable web design, professional">
-        <meta name="author" content="Ed Bert">       
-        <link rel="icon" type="image/x-icon" href="./img/pin.png"/>
-        <title>Acme Web Design | About</title>
-        <link rel="stylesheet" href="./css/style.css">
-    </head>
-    <body>
-        <header>
-            <div class="container">
-                <div id="branding">
-                    <h1><spam class="highlight">Acme</spam> Web Design</h1>
-                </div>
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li class="current"><a href="about.html">About</a></li>
-                        <li><a href="services.html">Services</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </header>
-        <section id="main">
-            <div class="container">
-                <article id="main-col">
-                    <h1 class="page-title">About Us</h1>
-                    <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis tristique erat efficitur, pretium nulla sit amet, rutrum dui. Morbi rhoncus convallis euismod. Aliquam varius odio ac lectus pretium mollis. Suspendisse tincidunt sodales magna vitae pulvinar. Nulla at tincidunt magna. Pellentesque quis lacinia ipsum, nec viverra neque. Sed tempus dui turpis, quis sagittis est egestas non. Vestibulum at turpis nisl. Etiam nibh purus, efficitur vitae erat id, condimentum vestibulum ipsum.
-                    </p>
-                    <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis tristique erat efficitur, pretium nulla sit amet, rutrum dui. Morbi rhoncus convallis euismod. Aliquam varius odio ac lectus pretium mollis. Suspendisse tincidunt sodales magna vitae pulvinar. Nulla at tincidunt magna. Pellentesque quis lacinia ipsum, nec viverra neque. Sed tempus dui turpis, quis sagittis est egestas non. Vestibulum at turpis nisl. Etiam nibh purus, efficitur vitae erat id, condimentum vestibulum ipsum.
-                    </p>
-                </article>
-                <aside id="sidebar">
-                    <div class="dark">
-                        <h3>What We Do</h3>
-                            <p>
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis tristique erat efficitur, pretium nulla sit amet, rutrum dui. Morbi rhoncus convallis euismod.
-                            </p>                                
-                    </div>
-                </aside>                
-            </div>
-        </section>
-        <section id="newsletter">
-            <div class="container">
-                <h1>Subscribe To Our Newsletter</h1>
-                <form action="process.php">
-                    <input type="email" placeholder="Enter Email...">
-                    <button type="submit" class="button_1">Subscribe</button>                </form>
-            </div>
-        </section>
-        <footer>
-            <p>Acme Webdesign, Copyright &copy; 2017</p>
-        </footer>
-    </body>
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Character encoding and viewport make text and responsive layouts work correctly. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Acme Web Design is a fictional responsive website example."
+    />
+    <title>Acme Web Design | About</title>
+    <link rel="icon" type="image/png" href="img/pin.png" />
+    <!-- Presentation and interactive behavior stay in separate files. -->
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/demo.js" defer></script>
+  </head>
+  <body>
+    <!-- The skip link lets keyboard users bypass repeated navigation. -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-layout">
+        <h1 class="brand"><span>Acme</span> Web Design</h1>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <!-- The main article and the supporting aside become columns on wider screens. -->
+      <div class="container page-layout">
+        <article>
+          <h2>About Us</h2>
+          <p>
+            Acme Web Design is a fictional creative studio focused on building
+            useful, welcoming websites for growing businesses.
+          </p>
+          <p>
+            We believe a good website should be easy to navigate, reflect its
+            owner's identity, and work comfortably on screens of all sizes. From
+            the first sketch to the final details, we keep people at the center
+            of the process.
+          </p>
+        </article>
+        <aside class="dark">
+          <h2>What We Do</h2>
+          <p>
+            We combine clear content, responsive layouts, and thoughtful visual
+            design to create websites that make a strong first impression.
+          </p>
+        </aside>
+      </div>
+    </main>
+    <!-- The same newsletter demonstration appears on every page. -->
+    <section class="newsletter">
+      <div class="container newsletter-layout">
+        <div>
+          <h2>Subscribe to Our Newsletter</h2>
+          <p class="demo-note">Demo website - no data is sent.</p>
+        </div>
+        <form
+          class="demo-form newsletter-form"
+          data-message="Thanks! You are subscribed in this demo."
+        >
+          <label for="newsletter-email">Email Address</label>
+          <div class="newsletter-controls">
+            <input
+              id="newsletter-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="Enter your email"
+              required
+            /><button type="submit" disabled>Subscribe</button>
+          </div>
+          <p class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <footer><p>Acme Web Design - a fictional website example</p></footer>
+  </body>
 </html>
-
-<!-- Browser Sync -->
-<!-- 
-    You can sync this code using VSCode Browser Sync by typing "Server mode in browser" and then
-    chosing the following files to be sync "*.html|./css/*.css".
--->
-
