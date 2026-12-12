@@ -1,58 +1,61 @@
 # Acme Web Design
 
-Um site institucional de exemplo para uma empresa fictícia de web design. O projeto foi criado para demonstrar como estruturar e estilizar um site responsivo simples e para servir de ponto de partida para estudos e novos projetos.
+Um site institucional de exemplo para uma empresa fictícia de web design. O projeto demonstra como estruturar e estilizar um site responsivo simples e serve como ponto de partida para estudos e novos projetos.
 
-As páginas e os textos estão em inglês. A empresa, os serviços e os preços são fictícios. Os formulários simulam uma interação: **nenhuma informação é enviada ou armazenada**.
+As páginas estão em inglês. A empresa, os serviços e os preços são fictícios; os formulários apenas simulam uma interação.
 
-## O que você encontrará
+## O que há no site
 
-- **Home:** apresentação da empresa e de suas áreas de atuação.
-- **About:** descrição da empresa e de sua proposta de trabalho.
-- **Services:** exemplos de serviços e preços, com um formulário de orçamento.
-- **Newsletter:** formulário de inscrição presente nas três páginas.
-- **Layout responsivo:** organização adaptada a telas menores e maiores.
-- **Acessibilidade básica:** navegação por teclado, link para pular ao conteúdo, identificação dos campos e mensagens de retorno acessíveis.
+| Página | Conteúdo |
+| --- | --- |
+| [Home](src/index.html) | Apresentação da empresa e de suas áreas de atuação. |
+| [About](src/about.html) | Descrição da empresa e de sua proposta de trabalho. |
+| [Services](src/services.html) | Exemplos de serviços e preços, com formulário de orçamento. |
 
-## Tecnologias e organização
+As três páginas incluem um formulário de newsletter. O layout se adapta a diferentes tamanhos de tela e oferece recursos básicos de acessibilidade, como navegação por teclado, link para pular ao conteúdo e identificação dos campos.
 
-O projeto usa tecnologias disponíveis no navegador, sem frameworks, dependências ou etapa de compilação:
+## Tecnologias
 
-| Camada | Responsabilidade | Onde encontrar |
+O site usa recursos disponíveis no navegador, sem frameworks, dependências ou etapa de compilação:
+
+| Camada | Responsabilidade | Arquivos |
 | --- | --- | --- |
-| HTML | Conteúdo, estrutura, links e campos dos formulários | `src/*.html` |
-| CSS | Cores, tipografia, espaçamento e layout responsivo | `src/css/style.css` |
-| JavaScript | Simulação do envio dos formulários | `src/js/demo.js` |
+| HTML | Conteúdo, estrutura, links e formulários. | [Páginas em `src/`](src/) |
+| CSS | Cores, tipografia, espaçamento e layout responsivo. | [style.css](src/css/style.css) |
+| JavaScript | Simulação do envio dos formulários. | [demo.js](src/js/demo.js) |
 
-Os arquivos têm comentários que explicam as principais seções e escolhas. A separação entre as camadas facilita experimentar alterações no visual sem misturar estilos à estrutura das páginas.
+Os comentários no código explicam as principais seções e escolhas. A separação entre as camadas facilita experimentar alterações na apresentação sem misturar estilos à estrutura das páginas.
 
 ## Como executar
 
-Não é necessário instalar dependências. Baixe ou clone o repositório e abra o arquivo `src/index.html` em seu navegador. Use o menu para navegar entre as páginas.
+Baixe ou clone o repositório e abra [src/index.html](src/index.html) no navegador. Nenhuma instalação de dependências é necessária.
 
-Se preferir servir o site localmente e tiver o Python 3 instalado, abra um terminal na raiz do projeto e execute:
+Se preferir um servidor local e tiver o Python 3 instalado, abra um terminal na raiz do projeto e execute:
 
 ```sh
 python -m http.server 8000 --directory src
 ```
 
-Acesse [http://localhost:8000/](http://localhost:8000/). Para encerrar o servidor, pressione `Ctrl+C` no terminal.
+Acesse [http://localhost:8000/](http://localhost:8000/). Para encerrar o servidor, pressione `Ctrl+C` no terminal. Em outro servidor estático, configure `src/` como diretório público.
 
 ## Como funcionam os formulários
 
-Os formulários são uma demonstração, sem backend ou integração com serviços externos. Ao preencher os campos e clicar no botão, o navegador valida as informações e o JavaScript mostra uma mensagem simulada de sucesso. Use dados de exemplo, como `nome@exemplo.com`.
+Os formulários de newsletter e orçamento são demonstrações, sem backend ou integração com serviços externos. O navegador valida os campos e o JavaScript mostra uma confirmação simulada. **Nenhuma informação é enviada ou armazenada.**
 
-Os campos de e-mail exigem uma parte antes do `@` e um domínio com pelo menos um ponto. A validação confere o formato, mas não verifica se o endereço existe. Sem JavaScript, os botões permanecem desabilitados e a simulação não funciona.
+Os e-mails devem ter uma parte antes do `@` e um domínio com ponto, como `nome@exemplo.com`. Essa validação confere o formato, mas não verifica se o endereço existe. Sem JavaScript, os botões permanecem desabilitados.
 
-## Como usar como exemplo
+## Como estudar e adaptar
 
-1. Comece por `src/index.html` para conhecer a estrutura de uma página e sua ligação com o CSS e o JavaScript.
-2. Experimente mudar cores, espaçamentos ou o layout em `src/css/style.css` e observe o resultado em diferentes larguras de tela.
-3. Compare as três páginas para entender como compartilham a navegação, o rodapé e os estilos.
-4. Para criar seu próprio site, substitua textos, imagens, nome e preços pelos seus. Se precisar de formulários reais, será necessário implementar e validar uma solução de envio apropriada.
+1. Comece por [src/index.html](src/index.html) para conhecer a estrutura da página e sua ligação com o CSS e o JavaScript.
+2. Experimente mudar cores, espaçamentos ou o layout em [style.css](src/css/style.css) e observe o resultado em diferentes larguras de tela.
+3. Compare as páginas para entender como compartilham navegação, rodapé e estilos.
+4. Para criar seu próprio site, substitua os dados fictícios. Se precisar de formulários reais, implemente uma solução de envio apropriada e valide os dados no servidor.
 
-Cada página possui um título e uma descrição próprios. O [guia de SEO](docs/SEO.md) explica as escolhas existentes, mostra diagramas e apresenta orientações para adaptar e publicar o site.
+## Documentação
 
-## Estrutura de arquivos
+Em [docs/](docs/), o [guia de SEO](docs/SEO.md) apresenta os recursos existentes, diagramas verticais e orientações para adaptar o conteúdo e publicar um site.
+
+## Estrutura do projeto
 
 ```text
 acmewebsite/
@@ -63,16 +66,14 @@ acmewebsite/
 │   ├── css/style.css    Estilos e regras responsivas
 │   ├── js/demo.js       Simulação dos formulários
 │   └── img/             Imagens e ícones locais
+├── docs/                Documentação complementar
 ├── control/             Estado e histórico do projeto
-├── docs/SEO.md          Guia de SEO e publicação
 ├── AGENTS.md            Instruções para agentes
 ├── CLAUDE.md            Referência às instruções para agentes
 ├── LICENSE              Texto da licença
 └── README.md            Apresentação e instruções
 ```
 
-O estado e as verificações pendentes estão em [control/STATUS.md](control/STATUS.md).
+## Estado e licença
 
-## Licença
-
-O código é distribuído sob a GNU General Public License v3.0. Consulte [LICENSE](LICENSE) para conhecer os termos antes de reutilizá-lo.
+O estado e as verificações pendentes estão em [control/STATUS.md](control/STATUS.md). O código é distribuído sob a GNU General Public License v3.0; consulte [LICENSE](LICENSE) antes de reutilizá-lo.
