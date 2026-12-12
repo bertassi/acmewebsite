@@ -1,5 +1,3 @@
 ﻿# Status
 
-## Verificações pendentes
-
-- Completar a revisão de acessibilidade. HTML verificado com html-validate e sintaxe CSS analisada com Stylelint; o teste automático com axe não pôde ser concluído — fonte: [src/](../src/).
+Não há tarefas ou verificações pendentes registradas. O teste manual com leitor de tela foi dispensado pelo usuário; axe-core nas três páginas não apresentou violações automáticas após os ajustes de região da newsletter — fonte: [src/](../src/).

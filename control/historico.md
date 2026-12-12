@@ -9,3 +9,4 @@
 2026-11-26 | mudou: .gitignore mínimo criado (lixo de Python, editor e sistema) | conferido: nenhum arquivo rastreado passou a ser ignorado | divergências: nenhuma
 2026-12-12 | mudou: conteúdo fictício, formulários simulados, layout responsivo, acessibilidade e documentação; publicação no Pages descartada | conferido: páginas, estilos, formulários e README | divergências: nenhuma
 2026-12-12 | mudou: validação HTML realizada, sintaxe CSS analisada e revisão de acessibilidade mantida pendente | conferido: html-validate nas três páginas, Stylelint no CSS e README sobre estrutura e execução | divergências: nenhuma
+2026-12-12 | mudou: identificada a região de newsletter e encerrada a verificação de acessibilidade conforme decisão do usuário; no 7C0, contraste ajustado | conferido: axe-core nas páginas, HTML e README sobre acessibilidade e formulários | divergências: nenhuma
