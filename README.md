@@ -50,7 +50,7 @@ Os campos de e-mail exigem uma parte antes do `@` e um domínio com pelo menos u
 3. Compare as três páginas para entender como compartilham a navegação, o rodapé e os estilos.
 4. Para criar seu próprio site, substitua textos, imagens, nome e preços pelos seus. Se precisar de formulários reais, será necessário implementar e validar uma solução de envio apropriada.
 
-Cada página possui um título e uma descrição próprios, que também podem servir de exemplo para adaptar o conteúdo a mecanismos de busca. Se publicar seu site, revise esses textos e configure os recursos adequados ao endereço escolhido.
+Cada página possui um título e uma descrição próprios. O [guia de SEO](docs/SEO.md) explica as escolhas existentes, mostra diagramas e apresenta orientações para adaptar e publicar o site.
 
 ## Estrutura de arquivos
 
@@ -64,6 +64,7 @@ acmewebsite/
 │   ├── js/demo.js       Simulação dos formulários
 │   └── img/             Imagens e ícones locais
 ├── control/             Estado e histórico do projeto
+├── docs/SEO.md          Guia de SEO e publicação
 ├── AGENTS.md            Instruções para agentes
 ├── CLAUDE.md            Referência às instruções para agentes
 ├── LICENSE              Texto da licença
