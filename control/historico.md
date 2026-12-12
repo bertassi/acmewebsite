@@ -8,3 +8,4 @@
 2026-11-23 | mudou: fontes acrescentadas às listas do STATUS | conferido: README em 2ed35db e páginas em src/ | divergências: nenhuma
 2026-11-26 | mudou: .gitignore mínimo criado (lixo de Python, editor e sistema) | conferido: nenhum arquivo rastreado passou a ser ignorado | divergências: nenhuma
 2026-12-12 | mudou: conteúdo fictício, formulários simulados, layout responsivo, acessibilidade e documentação; publicação no Pages descartada | conferido: páginas, estilos, formulários e README | divergências: nenhuma
+2026-12-12 | mudou: validação HTML realizada, sintaxe CSS analisada e revisão de acessibilidade mantida pendente | conferido: html-validate nas três páginas, Stylelint no CSS e README sobre estrutura e execução | divergências: nenhuma

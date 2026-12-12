@@ -2,4 +2,4 @@
 
 ## Verificações pendentes
 
-- Validar HTML e CSS com validadores dedicados e completar a revisão de acessibilidade — fonte: [src/](../src/).
+- Completar a revisão de acessibilidade. HTML verificado com html-validate e sintaxe CSS analisada com Stylelint; o teste automático com axe não pôde ser concluído — fonte: [src/](../src/).
