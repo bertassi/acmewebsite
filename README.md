@@ -51,6 +51,14 @@ Os e-mails devem ter uma parte antes do `@` e um domínio com ponto, como `nome@
 3. Compare as páginas para entender como compartilham navegação, rodapé e estilos.
 4. Para criar seu próprio site, substitua os dados fictícios. Se precisar de formulários reais, implemente uma solução de envio apropriada e valide os dados no servidor.
 
+## Como contribuir
+
+1. Abrir [src/index.html](src/index.html) no navegador, sem instalar nada.
+2. Conferir cada página alterada em celular, tablet e desktop.
+3. Validar o HTML no [validador do W3C](https://validator.w3.org/) e o CSS no [validador de CSS](https://jigsaw.w3.org/css-validator/).
+4. Manter os recursos de acessibilidade: navegação por teclado, link para pular ao conteúdo e campos identificados.
+5. Enviar a mudança com uma imagem do antes e do depois.
+
 ## Documentação
 
 Em [docs/](docs/), o [guia de SEO](docs/SEO.md) apresenta os recursos existentes, diagramas verticais e orientações para adaptar o conteúdo e publicar um site.
